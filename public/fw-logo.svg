@@ -1,0 +1,134 @@
+<svg viewBox="0 0 540 270" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fw-chrome-f-face" x1="60" y1="50" x2="280" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="25%" stop-color="#E2E8F0" />
+      <stop offset="50%" stop-color="#CBD5E1" />
+      <stop offset="75%" stop-color="#94A3B8" />
+      <stop offset="100%" stop-color="#64748B" />
+    </linearGradient>
+    <linearGradient id="fw-chrome-f-bevel" x1="50" y1="40" x2="290" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#334155" />
+      <stop offset="40%" stop-color="#1E293B" />
+      <stop offset="70%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#020617" />
+    </linearGradient>
+    <linearGradient id="fw-chrome-f-highlight" x1="70" y1="50" x2="280" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9" />
+      <stop offset="50%" stop-color="#F8FAFC" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#CBD5E1" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="fw-orange-swoosh" x1="60" y1="260" x2="280" y2="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EA580C" />
+      <stop offset="40%" stop-color="#F97316" />
+      <stop offset="80%" stop-color="#FBBF24" />
+      <stop offset="100%" stop-color="#FDE047" />
+    </linearGradient>
+    <linearGradient id="fw-growth-arrow" x1="160" y1="240" x2="520" y2="20" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EA580C" />
+      <stop offset="30%" stop-color="#F97316" />
+      <stop offset="70%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#FDE047" />
+    </linearGradient>
+    <linearGradient id="fw-growth-arrow-bevel" x1="170" y1="250" x2="510" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9A3412" />
+      <stop offset="60%" stop-color="#C2410C" />
+      <stop offset="100%" stop-color="#D97706" />
+    </linearGradient>
+    <linearGradient id="fw-blue-w-face" x1="230" y1="140" x2="470" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="25%" stop-color="#0284C7" />
+      <stop offset="60%" stop-color="#0369A1" />
+      <stop offset="100%" stop-color="#075985" />
+    </linearGradient>
+    <linearGradient id="fw-blue-w-bevel" x1="220" y1="130" x2="480" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0369A1" />
+      <stop offset="40%" stop-color="#0C4A6E" />
+      <stop offset="100%" stop-color="#082F49" />
+    </linearGradient>
+    <linearGradient id="fw-blue-w-right-arrow" x1="360" y1="260" x2="470" y2="80" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284C7" />
+      <stop offset="40%" stop-color="#0369A1" />
+      <stop offset="80%" stop-color="#0284C7" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+    <linearGradient id="fw-megaphone-cone" x1="240" y1="160" x2="305" y2="105" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D97706" />
+      <stop offset="35%" stop-color="#F59E0B" />
+      <stop offset="70%" stop-color="#FCD34D" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+    <linearGradient id="fw-bar-chart" x1="370" y1="130" x2="420" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EA580C" />
+      <stop offset="50%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#FBBF24" />
+    </linearGradient>
+    <radialGradient id="fw-target-red" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#EF4444" />
+      <stop offset="70%" stop-color="#DC2626" />
+      <stop offset="100%" stop-color="#991B1B" />
+    </radialGradient>
+  </defs>
+  <g id="soaring-growth-arrow">
+    <path d="M 68 266 L 240 162 C 280 138 335 118 395 90 L 440 68 L 434 88 L 476 80 L 512 18 L 440 28 L 462 42 L 390 74 C 330 102 270 125 220 156 L 68 266 Z" fill="url(#fw-growth-arrow-bevel)" />
+    <path d="M 74 260 L 244 154 C 285 130 340 108 400 80 L 445 58 L 438 78 L 478 70 L 518 10 L 442 22 L 466 36 L 394 66 C 334 94 274 118 224 148 L 74 260 Z" fill="url(#fw-growth-arrow)" />
+  </g>
+  <g id="f-orange-accent">
+    <polygon points="66,268 140,230 260,146 242,142 125,225 66,268" fill="url(#fw-orange-swoosh)" />
+  </g>
+  <g id="bar-chart-metrics">
+    <path d="M 378 128 L 388 128 L 388 108 L 378 108 Z" fill="url(#fw-bar-chart)" />
+    <polygon points="378,108 388,108 392,104 382,104" fill="#FDE047" />
+    <polygon points="388,108 388,128 392,124 392,104" fill="#D97706" />
+    <path d="M 394 128 L 404 128 L 404 90 L 394 90 Z" fill="url(#fw-bar-chart)" />
+    <polygon points="394,90 404,90 408,86 398,86" fill="#FDE047" />
+    <polygon points="404,90 404,128 408,124 408,86" fill="#D97706" />
+    <path d="M 410 128 L 420 128 L 420 70 L 410 70 Z" fill="url(#fw-bar-chart)" />
+    <polygon points="410,70 420,70 424,66 414,66" fill="#FDE047" />
+    <polygon points="420,70 420,128 424,124 424,66" fill="#D97706" />
+    <path d="M 382 100 Q 400 82 422 52 L 416 52 L 428 46 L 426 58 L 422 55" stroke="#F59E0B" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  </g>
+  <g id="target-bullseye">
+    <circle cx="355" cy="116" r="30" fill="#7F1D1D" />
+    <circle cx="354" cy="115" r="28" fill="#F8FAFC" />
+    <circle cx="354" cy="115" r="24" fill="url(#fw-target-red)" />
+    <circle cx="354" cy="115" r="17" fill="#F8FAFC" />
+    <circle cx="354" cy="115" r="10" fill="url(#fw-target-red)" />
+    <circle cx="354" cy="115" r="3.5" fill="#FDE047" />
+    <g id="target-arrow">
+      <line x1="390" y1="80" x2="355" y2="115" stroke="#F59E0B" stroke-width="4.5" stroke-linecap="round" />
+      <polygon points="386,84 398,72 392,86" fill="#EA580C" />
+      <polygon points="388,80 398,74 394,70" fill="#FDE047" />
+    </g>
+  </g>
+  <g id="megaphone">
+    <rect x="250" y="146" width="9" height="18" rx="2" transform="rotate(-25 250 146)" fill="#1E293B" />
+    <ellipse cx="245" cy="144" rx="6" ry="11" transform="rotate(30 245 144)" fill="#0F172A" />
+    <path d="M 245 135 L 290 98 L 297 142 L 245 152 Z" fill="url(#fw-megaphone-cone)" />
+    <ellipse cx="293" cy="120" rx="6.5" ry="23" transform="rotate(12 293 120)" fill="#F59E0B" />
+    <ellipse cx="293" cy="120" rx="4" ry="19" transform="rotate(12 293 120)" fill="#78350F" />
+    <path d="M 308 108 L 318 102" stroke="#F59E0B" stroke-width="3" stroke-linecap="round" />
+    <path d="M 314 120 L 326 120" stroke="#F59E0B" stroke-width="3.5" stroke-linecap="round" />
+    <path d="M 308 132 L 318 138" stroke="#F59E0B" stroke-width="3" stroke-linecap="round" />
+  </g>
+  <g id="chrome-letter-f">
+    <path d="M 100 52 L 285 52 L 255 88 L 175 88 L 165 132 L 240 132 L 215 168 L 155 168 L 132 265 L 75 265 L 100 52 Z" fill="url(#fw-chrome-f-bevel)" stroke="#0F172A" stroke-width="3" stroke-linejoin="miter" />
+    <polygon points="100,52 285,52 270,70 115,70" fill="#475569" />
+    <polygon points="285,52 255,88 245,82 270,70" fill="#1E293B" />
+    <polygon points="165,132 240,132 230,146 160,146" fill="#64748B" />
+    <polygon points="240,132 215,168 205,160 230,146" fill="#1E293B" />
+    <path d="M 108 60 L 270 60 L 248 84 L 168 84 L 158 138 L 228 138 L 208 162 L 148 162 L 126 255 L 84 255 L 108 60 Z" fill="url(#fw-chrome-f-face)" />
+    <path d="M 112 63 L 265 63 L 260 69 L 118 69 Z" fill="url(#fw-chrome-f-highlight)" />
+    <path d="M 108 60 L 86 253 L 94 253 L 114 65 Z" fill="#FFFFFF" opacity="0.75" />
+    <path d="M 160 140 L 225 140 L 220 144 L 156 144 Z" fill="#FFFFFF" opacity="0.8" />
+  </g>
+  <g id="blue-letter-w">
+    <path d="M 230 180 L 266 265 L 340 265 L 372 195 L 405 265 L 476 130 L 452 130 L 396 230 L 360 162 L 315 240 L 285 180 Z" fill="url(#fw-blue-w-bevel)" stroke="#082F49" stroke-width="3" stroke-linejoin="round" />
+    <polygon points="236,184 270,258 310,258 335,200 305,200 286,242 260,184" fill="url(#fw-blue-w-face)" />
+    <path d="M 338 200 L 366 258 L 402 258 L 468 135 L 438 135 L 388 232 L 358 175 Z" fill="url(#fw-blue-w-right-arrow)" />
+    <polygon points="236,184 260,184 250,178 228,178" fill="#38BDF8" />
+    <polygon points="310,258 335,200 330,195 304,254" fill="#0284C7" />
+    <polygon points="402,258 468,135 460,130 395,252" fill="#7DD3FC" opacity="0.8" />
+    <polygon points="468,135 438,135 444,128 474,128" fill="#BAE6FD" />
+  </g>
+</svg>
